@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accueil — 600 Emoji</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css" onerror="this.remove()">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css" onerror="this.remove()">
+<style>
+:root {
+  --gold:#d4af37; --silver:#c0c0c0; --black:#000; --white:#fff;
+  --bg:#0a0a0a; --fg:#f5f5f5; --card:#1a1a1a;
+}
+html[data-theme="light"] { --bg:#fafafa; --fg:#111; --card:#fff; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--fg); font-family:'Special Elite',Georgia,serif; min-height:100%; }
+body { background-image:repeating-linear-gradient(45deg,rgba(212,175,55,0.05) 0 10px,transparent 10px 20px); }
+body > nav.main-menu, body > nav.social-menu, body > header.toolbar {
+  display:flex !important; justify-content:center !important; align-items:center !important;
+  margin-left:auto !important; margin-right:auto !important; float:none !important; width:100% !important; text-align:center !important;
+}
+body > nav.main-menu > ul, body > nav.social-menu > ul {
+  display:flex !important; justify-content:center !important; align-items:center !important;
+  flex-wrap:wrap !important; margin:0 auto !important; padding:0 !important; list-style:none !important; float:none !important;
+}
+nav.main-menu a, nav.social-menu a {
+  display:inline-block; padding:6px 12px; color:var(--fg); text-decoration:none;
+  border:1px solid var(--gold); border-radius:6px; font-size:14px;
+  background:rgba(0,0,0,0.4); transition:background .2s, color .2s;
+}
+nav.main-menu li.active a { background:var(--gold); color:#000; }
+nav.main-menu a:hover, nav.social-menu a:hover { background:var(--silver); color:#000; }
+header.toolbar .tb-btn {
+  background:#222; color:var(--fg); border:1px solid var(--gold);
+  padding:8px 14px; border-radius:6px; cursor:pointer; font:inherit;
+  text-decoration:none; display:inline-block;
+}
+header.toolbar .tb-btn:hover { background:var(--gold); color:#000; }
+header.toolbar .tb-btn[data-action="music"] {
+  background:linear-gradient(90deg,#d4af37,#c0c0c0,#fff,#d4af37);
+  background-size:300% 100%; animation:musique-shimmer 6s linear infinite;
+  color:#000; font-weight:bold;
+}
+@keyframes musique-shimmer { 0% { background-position:0 0; } 100% { background-position:300% 0; } }
+.page-hero {
+  background:radial-gradient(circle at 30% 30%,#d4af37 0%,#000 70%); padding:24px 16px; margin:0 auto 16px;
+  text-align:center; border-bottom:2px solid var(--gold);
+}
+.page-hero h1 { margin:0; font-size:28px; color:var(--white); text-shadow:0 2px 8px #000; }
+.page-hero p { margin:8px 0 0; color:var(--silver); }
+main { padding:0 16px 24px; max-width:1400px; margin:0 auto; }
+.intro { background:var(--card); padding:12px 16px; border-left:3px solid var(--gold); margin:0 0 16px; border-radius:4px; }
+.grid {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:16px; padding:0;
+}
+.tile {
+  background:var(--card); border:1px solid var(--gold); padding:8px;
+  text-align:center; transition:transform .25s, box-shadow .25s;
+  display:flex; flex-direction:column; align-items:center; word-break:break-all;
+}
+.tile:hover { transform:translateY(-3px); box-shadow:0 6px 14px rgba(212,175,55,0.4); }
+.tile .thumb {
+  width:100%; aspect-ratio:1/1; object-fit:cover; clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+  background:#000;
+}
+.tile-meta { font-size:12px; color:var(--silver); margin-top:6px; }
+.tile-name { font-size:12px; margin-top:4px; word-break:break-all; }
+.collection-tile {
+  background:var(--card); border:1px solid var(--gold); padding:0;
+  overflow:hidden; text-decoration:none; color:var(--fg);
+  display:flex; flex-direction:column; transition:transform .25s, box-shadow .25s;
+}
+.collection-tile:hover { transform:translateY(-4px); box-shadow:0 8px 20px rgba(212,175,55,0.5); }
+.collection-tile .thumb {
+  width:100%; aspect-ratio:1/1; object-fit:cover; clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+}
+.collection-tile .title { padding:8px; font-weight:bold; }
+.collection-tile .count { padding:0 8px 8px; font-size:12px; color:var(--silver); }
+audio, video { width:100%; max-width:320px; }
+.pagination {
+  display:flex; justify-content:center; flex-wrap:wrap; gap:6px;
+  margin:24px 0 8px; padding:0;
+}
+.pagination a, .pagination span {
+  padding:6px 10px; border:1px solid var(--gold); color:var(--fg);
+  text-decoration:none; border-radius:4px; background:var(--card);
+}
+.pagination .current { background:var(--gold); color:#000; font-weight:bold; cursor:default; }
+.breadcrumb { font-size:13px; color:var(--silver); padding:8px 16px; }
+.breadcrumb a { color:var(--gold); text-decoration:none; }
+footer { text-align:center; padding:16px; color:var(--silver); font-size:12px; border-top:1px solid #333; margin-top:24px; }
+#lightbox {
+  position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:10000;
+  display:none; align-items:center; justify-content:center; flex-direction:column;
+}
+#lightbox[data-open="1"] { display:flex; }
+#lightbox img { max-width:90vw; max-height:80vh; object-fit:contain; }
+#lightbox .lb-caption { color:#fff; padding:8px; font-size:14px; }
+#lightbox .lb-close, #lightbox .lb-prev, #lightbox .lb-next {
+  position:absolute; background:rgba(0,0,0,0.6); border:1px solid var(--gold);
+  color:#fff; padding:8px 14px; cursor:pointer; font-size:18px; border-radius:4px;
+}
+#lightbox .lb-close { top:16px; right:16px; }
+#lightbox .lb-prev { left:16px; top:50%; transform:translateY(-50%); }
+#lightbox .lb-next { right:16px; top:50%; transform:translateY(-50%); }
+</style>
+
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+<nav class="main-menu" style="display:flex !important;justify-content:center !important;align-items:center !important;margin:8px auto !important;width:100% !important;float:none !important;text-align:center !important;">
+  <ul style="display:flex !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:6px 12px !important;margin:0 auto !important;padding:0 !important;list-style:none !important;width:auto !important;float:none !important;">
+      <li class="active"><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">Accueil</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/proget/index.html" target="_blank" rel="noopener">Menu Rapide</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html" target="_blank" rel="noopener">Aleatoire</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html" target="_blank" rel="noopener">Mes Bannieres</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Musique_Finale_Pascal/index.html" target="_blank" rel="noopener">Musique Pascal</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html" target="_blank" rel="noopener">Menu Sociaux</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Mes-videos-Arts/index.html" target="_blank" rel="noopener">Mon Arts</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html" target="_blank" rel="noopener">Video en ligne</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html" target="_blank" rel="noopener">Clips Video</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/HTML5Sticky/index.html" target="_blank" rel="noopener">Folie De Pascal</a></li>
+      <li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Optical_Full_Life/index.htm" target="_blank" rel="noopener">Illution Optique</a></li>
+  </ul>
+</nav>
+
+<nav class="social-menu" style="display:flex !important;justify-content:center !important;align-items:center !important;margin:8px auto !important;width:100% !important;float:none !important;text-align:center !important;">
+  <ul style="display:flex !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:6px 12px !important;margin:0 auto !important;padding:0 !important;list-style:none !important;width:auto !important;float:none !important;">
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+
+<header class="toolbar" style="display:flex !important;justify-content:center !important;align-items:center !important;flex-wrap:wrap !important;gap:10px !important;margin:8px auto !important;padding:8px !important;width:100% !important;float:none !important;background:rgba(0,0,0,0.85);">
+  <button type="button" class="tb-btn" data-action="music" data-music-href="musique/index.html">Musique</button>
+  <button type="button" class="tb-btn" data-action="font">Police</button>
+  <a class="tb-btn" data-action="home" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html">Accueil</a>
+  <button type="button" class="tb-btn" data-action="theme">Mode</button>
+</header>
+<div class="page-hero"><h1>600 Emoji — Galerie hors-ligne</h1><p>2 section(s) · 607 fichier(s) au total</p></div>
+<main>
+<p class="intro">Bienvenue. Cette galerie fonctionne entièrement hors-ligne depuis votre disque. Cliquez sur une vignette pour explorer une collection. Trois menus en haut : navigation principale, réseaux sociaux, outils (musique, police, accueil, mode clair/sombre).</p><div class="grid"><a class="collection-tile" href="image/index.html"><img class="thumb" src="image/A_Emoji/001.png" alt="image" loading="lazy"><div class="title">image</div><div class="count">600 fichier(s)</div></a>
+<a class="collection-tile" href="musique/index.html"><div class="thumb" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#000,#d4af37);color:#fff;font-weight:bold;font-size:18px;">musique</div><div class="title">musique</div><div class="count">7 fichier(s)</div></a></div>
+</main>
+
+<div id="lightbox" role="dialog" aria-modal="true">
+  <button type="button" class="lb-close" aria-label="Fermer">Fermer (Échap)</button>
+  <button type="button" class="lb-prev" aria-label="Précédent">&#9664;</button>
+  <img src="" alt="">
+  <button type="button" class="lb-next" aria-label="Suivant">&#9654;</button>
+  <div class="lb-caption"></div>
+</div>
+
+<footer>Site hors-ligne — Pascal Delfosse · 11 sections · 5 réseaux</footer>
+<script>
+(function(){
+  'use strict';
+  function setStyle(el, styles){
+    if(!el) return;
+    for(var k in styles){ el.style.setProperty(k, styles[k], 'important'); }
+  }
+  function lockCentering(){
+    var navs = document.querySelectorAll('body > nav.main-menu, body > nav.social-menu, body > header.toolbar');
+    for(var i=0;i<navs.length;i++){
+      setStyle(navs[i], {
+        'display':'flex','justify-content':'center','align-items':'center',
+        'margin-left':'auto','margin-right':'auto','float':'none',
+        'width':'100%','text-align':'center'
+      });
+    }
+    var uls = document.querySelectorAll('body > nav.main-menu > ul, body > nav.social-menu > ul');
+    for(var j=0;j<uls.length;j++){
+      setStyle(uls[j], {
+        'display':'flex','justify-content':'center','align-items':'center',
+        'flex-wrap':'wrap','margin':'0 auto','padding':'0','list-style':'none','float':'none'
+      });
+    }
+  }
+
+  var THEME_KEY='theme';
+  try {
+    var saved = localStorage.getItem(THEME_KEY);
+    if(saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch(e){}
+
+  var FONTS = [
+    "'Special Elite',Georgia,serif",
+    "'Courier New',Courier,monospace",
+    "Georgia,serif",
+    "'Trebuchet MS',sans-serif",
+    "Verdana,sans-serif"
+  ];
+  var FONT_NAMES = ["Calligraphique","Courier","Georgia","Trebuchet","Verdana"];
+  var FONT_KEY='font-idx';
+  function applyFont(idx){
+    document.body.style.fontFamily = FONTS[idx];
+    var b = document.querySelector('header.toolbar .tb-btn[data-action="font"]');
+    if(b) b.textContent = 'Police: ' + FONT_NAMES[idx];
+  }
+  var fontIdx = 0;
+  try { var f = parseInt(localStorage.getItem(FONT_KEY)||'0',10); if(!isNaN(f) && f>=0 && f<FONTS.length) fontIdx=f; } catch(e){}
+
+  function openMusic(btn){
+    var url = btn && btn.getAttribute('data-music-href');
+    if(!url) return;
+    window.open(url, 'lecteurMusique', 'width=480,height=380,scrollbars=yes,resizable=yes');
+  }
+
+  var lbItems = [];
+  var lbIdx = 0;
+  function lbCollect(){
+    lbItems = [];
+    var imgs = document.querySelectorAll('.grid .tile img.thumb');
+    for(var i=0;i<imgs.length;i++){
+      lbItems.push({src: imgs[i].getAttribute('src'), name: imgs[i].getAttribute('alt')||''});
+    }
+  }
+  function lbOpen(idx){
+    if(!lbItems.length) lbCollect();
+    if(!lbItems.length) return;
+    lbIdx = (idx+lbItems.length) % lbItems.length;
+    var lb = document.getElementById('lightbox');
+    if(!lb) return;
+    var img = lb.querySelector('img');
+    var cap = lb.querySelector('.lb-caption');
+    if(img) img.setAttribute('src', lbItems[lbIdx].src);
+    if(cap) cap.textContent = lbItems[lbIdx].name + ' (' + (lbIdx+1) + '/' + lbItems.length + ')';
+    lb.setAttribute('data-open','1');
+  }
+  function lbClose(){
+    var lb = document.getElementById('lightbox');
+    if(lb) lb.removeAttribute('data-open');
+  }
+
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== document){
+      if(t.matches && t.matches('header.toolbar [data-action]')){
+        var act = t.getAttribute('data-action');
+        if(act === 'music'){ e.preventDefault(); openMusic(t); return; }
+        if(act === 'theme'){
+          e.preventDefault();
+          var cur = document.documentElement.getAttribute('data-theme');
+          var next = (cur === 'light') ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem(THEME_KEY, next); } catch(err){}
+          return;
+        }
+        if(act === 'font'){
+          e.preventDefault();
+          fontIdx = (fontIdx+1) % FONTS.length;
+          applyFont(fontIdx);
+          try { localStorage.setItem(FONT_KEY, String(fontIdx)); } catch(err){}
+          return;
+        }
+      }
+      if(t.matches && t.matches('.grid .tile img.thumb')){
+        e.preventDefault();
+        lbCollect();
+        var src = t.getAttribute('src');
+        for(var i=0;i<lbItems.length;i++){ if(lbItems[i].src === src){ lbOpen(i); break; } }
+        return;
+      }
+      if(t.matches && t.matches('#lightbox .lb-close')){ e.preventDefault(); lbClose(); return; }
+      if(t.matches && t.matches('#lightbox .lb-prev')){ e.preventDefault(); lbOpen(lbIdx-1); return; }
+      if(t.matches && t.matches('#lightbox .lb-next')){ e.preventDefault(); lbOpen(lbIdx+1); return; }
+      if(t.id === 'lightbox'){ e.preventDefault(); lbClose(); return; }
+      t = t.parentNode;
+    }
+  });
+
+  document.addEventListener('keydown', function(e){
+    var lb = document.getElementById('lightbox');
+    if(!lb || lb.getAttribute('data-open') !== '1') return;
+    if(e.key === 'Escape') lbClose();
+    else if(e.key === 'ArrowLeft') lbOpen(lbIdx-1);
+    else if(e.key === 'ArrowRight') lbOpen(lbIdx+1);
+  });
+
+  function ready(fn){
+    if(document.readyState !== 'loading') fn();
+    else document.addEventListener('DOMContentLoaded', fn);
+  }
+  ready(function(){
+    lockCentering();
+    applyFont(fontIdx);
+  });
+})();
+</script>
+</body>
+</html>
